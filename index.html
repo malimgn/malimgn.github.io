@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DK Disposal Company | Cleanup Heroes of the Bay Area</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Lucide Icons for aesthetic service icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#hero" class="flex items-center space-x-2">
+                    <img src="company-logos/dump-king.jpg" onerror="this.onerror=null;this.src='https://placehold.co/64x64/1d4ed8/ffffff?text=DK';" alt="Dump King Disposal Logo" class="h-14 w-14 rounded-full object-cover shadow-lg">
+                    <span class="text-2xl font-black text-gray-900 tracking-tighter">
+                        <span class="text-red-600">DUMP KING</span> <span class="text-xl font-extrabold text-gray-500">DISPOSAL</span>
+                    </span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8 font-semibold">
+                    <a href="#services" class="nav-link text-gray-600 transition duration-150">Services</a>
+                    <a href="#process" class="nav-link text-gray-600 transition duration-150">How It Works</a>
+                    <a href="#faq" class="nav-link text-gray-600 transition duration-150">Pricing & FAQ</a>
+                    <a href="#contact" class="nav-link text-gray-600 transition duration-150">Contact</a>
+                </nav>
+
+                <!-- Phone Number (Prominent) -->
+                <div class="hidden md:block">
+                    <a href="tel:+18555534776" class="text-lg font-extrabold text-red-600 hover:text-red-700 transition duration-150">
+                        (855) 55-DISPOSAL
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-gray-700 hover:bg-gray-100" aria-label="Toggle menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-inner pb-4">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="closeMenu()">Services</a>
+                <a href="#process" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="closeMenu()">How It Works</a>
+                <a href="#faq" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="closeMenu()">Pricing & FAQ</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50" onclick="closeMenu()">Contact</a>
+                <a href="tel:+18555534776" class="block px-3 py-2 rounded-md text-base font-medium text-red-600 bg-red-50 hover:bg-red-100 mt-2">Call Now: (855) 55-DISPOSAL</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Above the Fold) -->
+    <section id="hero" class="text-center text-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <!-- Headline -->
+            <h1 class="text-5xl sm:text-7xl font-extrabold leading-tight tracking-tight mb-4 shadow-text">
+                Ready to Reclaim Your Space? <br class="hidden sm:inline">
+                <span style="color: var(--color-yellow);">Call the Cleanup Heroes!</span>
+            </h1>
+            <!-- Sub-Headline -->
+            <p class="text-xl sm:text-2xl font-light mb-8 opacity-95">
+                Fast, Affordable Junk Removal & Hoarding Cleanup in the **Entire Bay Area**.
+            </p>
+            <!-- Primary CTA Button -->
+            <a href="#contact" class="cta-button inline-block text-xl">
+                Get a Free, Fast Appraisal Now
+            </a>
+        </div>
+    </section>
+
+    <!-- The DK Difference (Core Benefits) -->
+    <section id="difference" class="py-12 sm:py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-10">Why Choose the Cleanup Heroes?</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Same-Day Service -->
+                <div class="flex flex-col items-center p-4">
+                    <div class="w-16 h-16 flex items-center justify-center rounded-full bg-red-100 mb-3" style="color: var(--color-red);">
+                        <i data-lucide="zap" class="w-8 h-8"></i>
+                    </div>
+                    <p class="font-bold text-lg">Lightning Fast</p>
+                    <p class="text-sm text-gray-500">Same-Day Service available to save the day!</p>
+                </div>
+                <!-- Affordable Pricing -->
+                <div class="flex flex-col items-center p-4">
+                    <div class="w-16 h-16 flex items-center justify-center rounded-full bg-blue-100 mb-3" style="color: var(--color-blue);">
+                        <i data-lucide="dollar-sign" class="w-8 h-8"></i>
+                    </div>
+                    <p class="font-bold text-lg">Affordable Pricing</p>
+                    <p class="text-sm text-gray-500">Upfront quotes with no hidden fees.</p>
+                </div>
+                <!-- Licensed & Insured -->
+                <div class="flex flex-col items-center p-4">
+                    <div class="w-16 h-16 flex items-center justify-center rounded-full bg-yellow-100 mb-3" style="color: var(--color-yellow);">
+                        <i data-lucide="shield-check" class="w-8 h-8"></i>
+                    </div>
+                    <p class="font-bold text-lg">Licensed & Insured</p>
+                    <p class="text-sm text-gray-500">Professional, safe, and respectful service.</p>
+                </div>
+                <!-- Eco-Friendly Disposal -->
+                <div class="flex flex-col items-center p-4">
+                    <div class="w-16 h-16 flex items-center justify-center rounded-full bg-green-100 mb-3 text-green-600">
+                        <i data-lucide="leaf" class="w-8 h-8"></i>
+                    </div>
+                    <p class="font-bold text-lg">Eco-Friendly</p>
+                    <p class="text-sm text-gray-500">We donate and recycle first—saving the planet, one haul at a time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Highlights -->
+    <section id="services" class="py-12 sm:py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <p class="text-sm font-semibold uppercase tracking-wider text-red-600">Our Superpowers</p>
+                <h2 class="text-4xl font-extrabold text-gray-900 mt-2">The Missions We Conquer</h2>
+                <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+                    No mess is too mighty, and no junk job is too large. We specialize in reclaiming your space quickly and efficiently.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Clutter Crusaders -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-red-500 hover:shadow-xl transition duration-300">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <i data-lucide="home" class="w-8 h-8 text-red-600"></i>
+                        <h3 class="text-2xl font-bold text-gray-900">Clutter Crusaders</h3>
+                    </div>
+                    <p class="text-gray-600">
+                        **Residential & General Junk:** Attic, garage, and basement cleanouts. We clear the clutter so you can use your space again. Fast, affordable appraisals that kick chaos to the curb.
+                    </p>
+                </div>
+                <!-- Hoarding Heroes -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-blue-500 hover:shadow-xl transition duration-300">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <i data-lucide="users" class="w-8 h-8 text-blue-600"></i>
+                        <h3 class="text-2xl font-bold text-gray-900">Hoarding Heroes</h3>
+                    </div>
+                    <p class="text-gray-600">
+                        **Sensitive Cleanups:** Discreet, compassionate, and respectful full-home cleanouts for estate clearings and sensitive situations. No mess too mighty, no job too big.
+                    </p>
+                </div>
+                <!-- Junk Busters -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-yellow-500 hover:shadow-xl transition duration-300">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <i data-lucide="truck" class="w-8 h-8 text-yellow-600"></i>
+                        <h3 class="text-2xl font-bold text-gray-900">Junk Busters</h3>
+                    </div>
+                    <p class="text-gray-600">
+                        **Heavy Hauling:** Appliance removal, outdoor junk, furniture, and construction debris. Heavy lifting done at superhero speed so you don't break your back.
+                    </p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#contact" class="text-lg font-semibold text-blue-600 hover:text-blue-800 transition duration-150">
+                    See our full list of acceptable items →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery: Before & After Transformations -->
+    <section id="gallery" class="py-12 sm:py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <p class="text-sm font-semibold uppercase tracking-wider text-red-600">Real Results</p>
+                <h2 class="text-4xl font-extrabold text-gray-900 mt-2">See Our Transformations</h2>
+                <p class="text-lg text-gray-600 mt-3">Witness the power of our cleanup heroes in action</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- Image 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden group hover:shadow-xl transition duration-300">
+                    <img src="junk-removal/dk-1.jpg" alt="Garage Before & After" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-3 text-center">
+                        <p class="text-sm font-bold text-gray-800">Garage Transformation</p>
+                        <p class="text-xs text-gray-500">Before → After</p>
+                    </div>
+                </div>
+                <!-- Image 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden group hover:shadow-xl transition duration-300">
+                    <img src="junk-removal/dk-2.jpg" alt="Yard Clearing Before & After" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-3 text-center">
+                        <p class="text-sm font-bold text-gray-800">Yard Clearing</p>
+                        <p class="text-xs text-gray-500">Before → After</p>
+                    </div>
+                </div>
+                <!-- Image 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden group hover:shadow-xl transition duration-300">
+                    <img src="junk-removal/dk-3.jpg" alt="House Cleanup Before & After" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-3 text-center">
+                        <p class="text-sm font-bold text-gray-800">Cleanup Mission</p>
+                        <p class="text-xs text-gray-500">Before → After</p>
+                    </div>
+                </div>
+                <!-- Image 4 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden group hover:shadow-xl transition duration-300">
+                    <img src="junk-removal/dk-4.jpg" alt="Renovation Before & After" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-3 text-center">
+                        <p class="text-sm font-bold text-gray-800">Hero at Work</p>
+                        <p class="text-xs text-gray-500">Before → After</p>
+                    </div>
+                </div>
+                <!-- Image 5 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden group hover:shadow-xl transition duration-300">
+                    <img src="junk-removal/dk-5.jpg" alt="Storage Clean Before & After" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-3 text-center">
+                        <p class="text-sm font-bold text-gray-800">Space Restoration</p>
+                        <p class="text-xs text-gray-500">Before → After</p>
+                    </div>
+                </div>
+                <!-- Image 6 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden group hover:shadow-xl transition duration-300">
+                    <img src="junk-removal/dk-6.jpg" alt="Room Clean Before & After" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-3 text-center">
+                        <p class="text-sm font-bold text-gray-800">Complete Cleanout</p>
+                        <p class="text-xs text-gray-500">Before → After</p>
+                    </div>
+                </div>
+                <!-- Image 7 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden group hover:shadow-xl transition duration-300">
+                    <img src="./company-logos/dk-statement1.jpg" alt="Clean Space Before & After" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-3 text-center">
+                        <p class="text-sm font-bold text-gray-800">Mission Accomplished</p>
+                        <p class="text-xs text-gray-500">Before → After</p>
+                    </div>
+                </div>
+                <!-- Image 8 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden group hover:shadow-xl transition duration-300">
+                    <img src="junk-removal/dk-explain.jpg" alt="Junk Removal Process" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                    <div class="p-3 text-center">
+                        <p class="text-sm font-bold text-gray-800">Our Process</p>
+                        <p class="text-xs text-gray-500">How We Do It</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-10">
+                <a href="#contact" class="inline-block bg-red-600 text-white font-bold py-3 px-8 rounded-lg hover:bg-red-700 transition duration-300">
+                    Get Your Space Transformed
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works (3 Steps) -->
+    <section id="process" class="py-12 sm:py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-extrabold text-gray-900 mb-12">Our 3-Step Cleanup Mission</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Step 1 -->
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 flex items-center justify-center rounded-full text-white font-black text-3xl mb-4" style="background-color: var(--color-red); box-shadow: 0 4px 10px rgba(220, 38, 38, 0.4);">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Initiate Contact</h3>
+                    <p class="text-gray-600">
+                        Get your **fast, free, no-obligation appraisal** by calling our dispatch or filling out the quick form below.
+                    </p>
+                </div>
+                <!-- Step 2 -->
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 flex items-center justify-center rounded-full text-white font-black text-3xl mb-4" style="background-color: var(--color-blue); box-shadow: 0 4px 10px rgba(29, 78, 216, 0.4);">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Deploy Team</h3>
+                    <p class="text-gray-600">
+                        Pick a convenient time—we’ll show up fast (even same-day!) ready to lift, load, and haul away everything.
+                    </p>
+                </div>
+                <!-- Step 3 -->
+                <div class="flex flex-col items-center">
+                    <div class="w-20 h-20 flex items-center justify-center rounded-full text-white font-black text-3xl mb-4" style="background-color: var(--color-crown-brown); box-shadow: 0 4px 10px rgba(139, 69, 19, 0.4);">
+                        3
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Space Restored</h3>
+                    <p class="text-gray-600">
+                        We haul it away, clean up the area, and you are left with a clutter-free space! Mission accomplished.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials & Reviews -->
+    <section id="reviews" class="py-12 sm:py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm font-semibold uppercase tracking-wider text-blue-600">What the Bay Area Says</p>
+            <h2 class="text-3xl font-extrabold text-gray-900 mt-2 mb-8">Trusted by Neighbors Across the Bay</h2>
+
+            <!-- Simple Carousel/Testimonial Block -->
+            <div class="bg-white p-8 rounded-xl shadow-2xl relative">
+                <i data-lucide="quote" class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-yellow-400 opacity-20"></i>
+                <p class="italic text-lg text-gray-700 mb-6">
+                    "The DK team truly were Cleanup Heroes! They cleared out an entire garage full of old appliances in less than an hour. Fast, professional, and the price was exactly what they quoted. Highly recommend to anyone in the Bay Area."
+                </p>
+                <p class="font-bold text-gray-900">— Sarah K., San Jose</p>
+                <div class="flex justify-center mt-3 text-yellow-500">
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                </div>
+            </div>
+            <p class="mt-4 text-sm text-gray-500">This is a mock review. Real testimonials will be loaded here.</p>
+        </div>
+    </section>
+
+    <!-- Pricing & FAQ Section -->
+    <section id="faq" class="py-12 sm:py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-center text-gray-900 mb-12">Pricing Transparency & FAQs</h2>
+
+            <!-- Pricing Model -->
+            <div class="bg-blue-50 p-6 rounded-xl mb-10 border-l-4 border-blue-600">
+                <h3 class="text-2xl font-bold text-blue-800 mb-3">Our Transparent Pricing Model</h3>
+                <p class="text-gray-700 mb-3">
+                    We charge based on the **volume** your junk takes up in our truck—from a minimum charge for single items to a full-truck load.
+                </p>
+                <ul class="list-disc ml-5 text-gray-700 space-y-1">
+                    <li>**Free, Fast Appraisal:** We provide an exact price before any work begins.</li>
+                    <li>**No Hidden Fees:** Labor, gas, and disposal are included in your quote.</li>
+                    <li>**Volume-Based:** You only pay for the space you use.</li>
+                </ul>
+            </div>
+
+            <!-- FAQ Accordion -->
+            <div id="accordion-faq" class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="flex justify-between items-center w-full p-5 bg-gray-50 hover:bg-gray-100 transition duration-150 text-left font-semibold text-lg" onclick="toggleFaq(1)">
+                        <span>Do I have to be home for the pickup?</span>
+                        <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-300" id="icon-1"></i>
+                    </button>
+                    <div id="content-1" class="hidden p-5 border-t border-gray-200 bg-white">
+                        <p class="text-gray-600">
+                            No! If the junk is located outside (curb, driveway, backyard), we can complete the removal and process payment over the phone or email. We’ll even send you a photo when the job is complete!
+                        </p>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="flex justify-between items-center w-full p-5 bg-gray-50 hover:bg-gray-100 transition duration-150 text-left font-semibold text-lg" onclick="toggleFaq(2)">
+                        <span>What items do you NOT take?</span>
+                        <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-300" id="icon-2"></i>
+                    </button>
+                    <div id="content-2" class="hidden p-5 border-t border-gray-200 bg-white">
+                        <p class="text-gray-600">
+                            For safety and regulatory reasons, we cannot haul hazardous waste. This includes paint, chemicals, asbestos, oils, and batteries. We can, however, take almost all household and construction debris!
+                        </p>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="flex justify-between items-center w-full p-5 bg-gray-50 hover:bg-gray-100 transition duration-150 text-left font-semibold text-lg" onclick="toggleFaq(3)">
+                        <span>Do you donate or recycle the junk?</span>
+                        <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-300" id="icon-3"></i>
+                    </button>
+                    <div id="content-3" class="hidden p-5 border-t border-gray-200 bg-white">
+                        <p class="text-gray-600">
+                            Absolutely! As part of our commitment to the Bay Area community, we actively sort through every load. Usable items are donated to local charities, and materials like metal and cardboard are recycled before anything goes to the landfill.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Quote Form) -->
+    <section id="contact" class="py-12 sm:py-20" style="background-color: var(--color-dark);">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-extrabold text-white text-center mb-10">Initiate Your Cleanup Mission</h2>
+
+            <div class="grid md:grid-cols-2 gap-8 bg-white p-8 rounded-xl shadow-2xl">
+                <!-- Contact Form -->
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Request a Free Appraisal</h3>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Your Name" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                        <input type="tel" placeholder="Phone Number" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                        <input type="email" placeholder="Email (For quote confirmation)" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required>
+                        <textarea placeholder="Tell us about the junk (e.g., 'Full garage cleanout' or 'Old refrigerator pickup')" rows="4" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-blue-500 focus:border-blue-500" required></textarea>
+                        <button type="submit" class="cta-button w-full text-lg">
+                            Send Mission Request
+                        </button>
+                        <p class="text-center text-sm text-gray-500">
+                            Serving the entire **Bay Area**!
+                        </p>
+                    </form>
+                </div>
+                <!-- Contact Info Panel -->
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Urgent Cleanup? Call Now.</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <i data-lucide="phone" class="w-6 h-6 text-red-600"></i>
+                            <a href="tel:+18555534776" class="text-xl font-extrabold text-red-600 hover:text-red-700">
+                                (855) 55-DISPOSAL
+                            </a>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i data-lucide="mail" class="w-6 h-6 text-blue-600"></i>
+                            <a href="mailto:dkdisposalcompany@gmail.com" class="text-lg text-blue-600 hover:underline">
+                                dkdisposalcompany@gmail.com
+                            </a>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-gray-600"></i>
+                            <span class="text-lg text-gray-700">
+                                Serving the entire San Francisco Bay Area
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-lg font-bold mb-2">DK Disposal Company | Cleanup Heroes</p>
+            <p class="text-sm text-gray-400 mb-4">
+                &copy; <span id="current-year"></span> DK Disposal Company. All rights reserved. Licensed & Insured.
+            </p>
+            <div class="space-x-4 text-sm">
+                <a href="#" class="text-gray-400 hover:text-blue-400">Privacy Policy</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="text-gray-400 hover:text-blue-400">Terms of Service</a>
+                <span class="text-gray-600">|</span>
+                <a href="tel:+18555534776" class="text-gray-400 hover:text-red-400">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
